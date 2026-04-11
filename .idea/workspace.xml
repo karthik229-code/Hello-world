@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="48b84f79-cfb4-4dbf-8dbf-817a53a89f0c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/HelloApp.java" beforeDir="false" />
-    </list>
+    <list default="true" id="48b84f79-cfb4-4dbf-8dbf-817a53a89f0c" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,7 +31,7 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "feat/uc5-defaultarg",
+    "git-widget-placeholder": "dev",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/nag/IdeaProjects/HelloApp/src/main/java/org/example/Main.java"
   }
